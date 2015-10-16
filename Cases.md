@@ -22,6 +22,7 @@ cases/problem1_sample.json
     }
 }
 ```
+The above example had two test cases (case #0 and #1), each with integer outputs.
 
 Cases can also be defined to accept multiple inputs. If the ordering of the inputs is clear, define them as a list. If not, define them as an indexed dictionary. Examples of both are as follows:
 cases/problem1_sample.json
@@ -40,6 +41,7 @@ cases/problem1_sample.json
     }
 }
 ```
+The above example had two test cases (#0 and #1), each with 3 integer inputs and an integer output
 
 cases/problem1_sample.json
 ```
@@ -61,4 +63,43 @@ cases/problem1_sample.json
     }
 }
 ```
+The above example had two test cases (#0 and #1), each with 3 integer inputs and an integer output
 
+When passing in an array for input, dictionary format is preferred to reduce confusion. As such:
+cases/problem1_sample.json
+```
+{
+    "cases" : 
+    {
+        "0" : {
+            "input" : {"0": [1,2,3,4,5]}
+            "output": -1
+        },
+        "1" : {
+            "input" : {"0": [5,4,3,2,1]}
+            "output":2
+        }
+    }
+}
+```
+
+2D arrays can be provided in the same fashion:
+cases/problem1_sample.json
+```
+{
+    "cases" : 
+    {
+        "0" : {
+            "input" : {"0": [[1,2,3,4,5],
+                             [6,7,8,9,10]]}
+            "output": -1
+        },
+        "1" : {
+            "input" : {"0": [[1,2,3],
+                             [4,5,6],
+                             [7,8,9]]}
+            "output":2
+        }
+    }
+}
+```

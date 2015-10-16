@@ -5,7 +5,7 @@ Writing Cases for PyCFramework
 
 
 ### Case Format ###
-Cases are defined in the following format, by default:
+Cases are defined in the following format, by default:  
 cases/problem1_sample.json
 ```
 {
@@ -24,7 +24,7 @@ cases/problem1_sample.json
 ```
 The above example had two test cases (case #0 and #1), each with integer outputs.
 
-Cases can also be defined to accept multiple inputs. If the ordering of the inputs is clear, define them as a list. If not, define them as an indexed dictionary. Examples of both are as follows:
+Cases can also be defined to accept multiple inputs. If the ordering of the inputs is clear, define them as a list. If not, define them as an indexed dictionary. Examples of both are as follows:  
 cases/problem1_sample.json
 ```
 {
@@ -65,7 +65,7 @@ cases/problem1_sample.json
 ```
 The above example had two test cases (#0 and #1), each with 3 integer inputs and an integer output
 
-When passing in an array for input, dictionary format is preferred to reduce confusion. As such:
+When passing in an array for input, dictionary format is preferred to reduce confusion. As such:  
 cases/problem1_sample.json
 ```
 {
@@ -83,7 +83,7 @@ cases/problem1_sample.json
 }
 ```
 
-2D arrays can be provided in the same fashion:
+2D arrays can be provided in the same fashion:  
 cases/problem1_sample.json
 ```
 {

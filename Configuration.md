@@ -26,6 +26,14 @@ runArguments: list     - A list of arguments taken by the runCommand. Sometimes 
                              or pointers to third-party libraries.
 ```
 
+Packages.json
+-------------
+This configuration file contains information for the packaging of cases for your programming competition. This packaging can be used to import problems into programming competition platforms such as HackerRrank. By default, a HackerRank packaging configuration is provided. The packages configuration file is split into top-level "layouts" which contain "types" and "compression" settings. The default HackerRank "layout" may be used as a template for any other layout which you wish to develop. Note that the cases inside the cases list for a given type reference the naming schemes defined in Definitions.json. The following Variables are available in the type naming field:
+```
+{input_output} - A string indicating whether this file contains input or output. The string is literally "input" or "output"
+{caseType}     - A string containing the case type. This is a direct relation to the field in Definitions.json
+{number}       - The case number
+
 Definitions.json
 ----------------
 This configuration file contains all information related to the customization of the competition the user is managing. Most configuration options relate to naming or thresholds for PyCFramework. Entries should not be added or removed from `definitions.json`. A full explanation is omitted here, as field names are self-explanatory.

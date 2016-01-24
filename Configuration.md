@@ -33,6 +33,7 @@ This configuration file contains information for the packaging of cases for your
 {input_output} - A string indicating whether this file contains input or output. The string is literally "input" or "output"
 {caseType}     - A string containing the case type. This is a direct relation to the field in Definitions.json
 {number}       - The case number
+```
 
 Definitions.json
 ----------------

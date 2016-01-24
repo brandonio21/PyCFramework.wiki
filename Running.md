@@ -31,7 +31,7 @@ A list of writers whose solutions will be tested
 
 ##### Optional Arguments #####
 `--showpass` - Shows cases that pass in the test output. Without this, only shows failing cases.  
-[Global Flags](#Global-Flags) - Used to filter which solutions to test
+[Global Flags](#global-flags) - Used to filter which solutions to test
 
 Writers Module
 --------------
@@ -42,10 +42,10 @@ Interfaced via `./runner.py writers <subcommand>`
 
 ##### Positional Arguments #####
 A subcommand and then arguments that will be relayed to that subcommand. Subcommands are as follows:  
-`add`  - Used to create a writer. Takes either a list of writer firstnames as positionals or a single positional writer name and [Global Flags](#Global-Flags) for other information.  
+`add`  - Used to create a writer. Takes either a list of writer firstnames as positionals or a single positional writer name and [Global Flags](#global-flags) for other information.  
 `assign` - Used to reassign problems to all writers. Overwrites all previous assignments
 `delete` - Deletes the writer provided via positionals without confirmation.  
-`edit` - Used to change details about a writer. Takes the writer as a positional and the new details using [Global Flags](#Global-Flags). Overwrites all existing data.  
+`edit` - Used to change details about a writer. Takes the writer as a positional and the new details using [Global Flags](#global-flags). Overwrites all existing data.  
 `import` - Imports writers from CSV files whose paths are provided via positional arguments. Formatting for CSV file follows: 
 ```
 <writerFirstName>,<writerFullName>,<writerEmail>,"<language1>,<language2>"

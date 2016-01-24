@@ -54,7 +54,7 @@ A subcommand and then arguments that will be relayed to that subcommand. Subcomm
 `todo` - Used to show what solutions a writer has yet to write. Takes a list of writers as positionals.  
 
 
-(Global-Flags)
+Global Flags
 --------------
 These flags are global for all modules and are integrated within most modules to enhance their functionality. They are mostly useful for filtering operations.   
 `--email` - Filter operation by list of emails  
